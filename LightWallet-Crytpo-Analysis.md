@@ -43,4 +43,6 @@ Used to encrypt all critical data, towards key store.
 
 Mnemonic Random Generation
 
+![alt text](https://raw.githubusercontent.com/wiki/Neufund/eth-lightwallet/seed.png "Logo Title Text 1")
+
 Create Wallet:
