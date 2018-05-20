@@ -29,10 +29,9 @@ if in NODE environment
 Takes password and salt then generates a key with a given length 
 32bytes in Original light wallet implementation currently represented with N as input.
 
-SCRYPT algorithm is used.
+SCRYPT algorithm is used. [Scrypt-async](https://github.com/dchest/scrypt-async-js)
 
 ![alt text](https://raw.githubusercontent.com/wiki/Neufund/eth-lightwallet/scrypt.png "Logo Title Text 1")
-[Scrypt-async](https://github.com/dchest/scrypt-async-js)
 
 ### Key Store Encryption
 
@@ -40,7 +39,8 @@ Used to encrypt all critical data, towards key store.
 `nacl.secretbox` is used to store data `secretbox` implements 
 `xsalsa20-poly1305.`
 
+![alt text](https://raw.githubusercontent.com/wiki/Neufund/eth-lightwallet/keystore.png "Logo Title Text 1")
+
 Mnemonic Random Generation
 
-
-Create Wallet: 
+Create Wallet:
